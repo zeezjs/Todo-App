@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+
+  <link rel="stylesheet" href="style.css">
+  
+  <title>Frontend Mentor | Todo app</title>
+</head>
+<body>
+
+  <div class="wrapper">
+    <img src="images/bg-desktop-dark.jpg" alt="todo-img" class="img">
+    <div class="container">
+      <div class="form-head">
+        <h1>TODO</h1>
+        <img src="images/icon-sun.svg" alt="" class="theme-changer">
+      </div>
+      <form action="" class="form">
+        <div class="input-wrapper">
+          <div class="prefixt"><span class="prefix"></span></div>
+          <input type="text" class="new-Todo" placeholder="Create a new todo..." id="newTodo">
+        </div>
+        <!-- List empty -->
+        <div class="todo-list list-empty">
+          <h1>Add a Todo</h1>
+          <small>Get productive now</small>
+        </div>
+        <!-- List All -->
+        <ul class="todo-list list-All" style="display: none;">
+          
+        </ul>
+        <!-- List Active -->
+        <ul class="todo-list list-Active" style="display: none;">
+          
+        </ul>
+        <!-- List completed -->
+        <ul class="todo-list list-complete" style="display: none;">
+
+        </ul>
+        <div class="footer">
+          <p class="footer-items-left">X items left</p>
+          <div class="footer-optns">
+            <p class="All-Todos">All</p>
+            <p class="Active-Todos">Active</p>
+            <p class="Completed-Todos">Completed</p>
+          </div>
+          <p class="footer-clear">Clear Completed</p>
+        </div>
+      </form>
+      <p class="footer-paragraph"> Drag and drop to reorder list</p>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

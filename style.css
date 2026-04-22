@@ -1,0 +1,210 @@
+@font-face {
+    font-family: 'Josefin Sans';
+    src: url('./')
+    format(ttf);
+    font-weight: 500 700;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'Josefin Sans';
+    src: url('./assets/fonts/PlusJakartaSans-Italic-VariableFont_wght.ttf')
+    format(ttf);
+    font-weight: 500 700;
+    font-style: italic;
+    font-display: swap;
+}
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+:root{
+    --Blue-500: hsl(220, 98%, 61%);
+    --Check-Background: linear-gradient hsl(192, 100%, 67%) to hsl(280, 87%, 65%);
+    /* Light theme */
+    --Gray-50: hsl(0, 0%, 98%);
+    --Purple-300: hsl(234, 39%, 85%);
+    --Gray-300: hsl(233, 11%, 84%);
+    --Gray-600: hsl(236, 9%, 61%);
+    --Navy-850: hsl(235, 19%, 35%);
+    /* Dark theme */
+    --Navy-950: hsl(235, 21%, 11%);
+    --Navy-900: hsl(235, 24%, 19%);
+    --Purple-300: hsl(234, 39%, 85%);
+    --Purple-100: (hover): hsl(236, 33%, 92%);
+    --Purple-600: hsl(235, 16%, 43%);
+    --Purple-700: hsl(233, 14%, 35%);
+    --Purple-800: hsl(237, 14%, 26%);
+    --Gray-600: hsl(236, 9%, 61%);
+    /* Typography */
+    --Font-size: 18px;
+}
+body{
+    background-color: var(--Navy-950);
+    position: relative;
+}
+.img{
+    max-width: 100%;
+    position: absolute;
+    top: 0;
+}
+.wrapper{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container{
+    width: 500px;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+.form-head{
+    display: flex;
+    color: white;
+    justify-content: space-between;
+}
+.new-Todo{
+    background-color: var(--Navy-950);
+    width: 100%;
+    /* border: 0; */
+    height: 48px;
+}
+.input-wrapper{
+    display: flex;
+    align-items: center;
+    font-size: 16px;
+    cursor: pointer;
+    overflow: hidden;
+    background-color: var(--Navy-900);
+    margin-bottom: 24px;
+    border-radius: 8px;
+    height: 56px;
+}
+.input-wrapper input{
+    flex: 1;
+    padding: 12px 16px;
+    background: transparent;
+    min-width: 0;
+    outline: 0;
+    border: 0;
+    color: white;
+}
+.prefixt{
+    display: flex;
+    padding: 0 12px;
+    /* align-items: center; */
+}
+span.prefix{
+    /* display: flex; */
+    width: 24px;
+    height: 24px;
+    border-radius: 24px;
+    border: 1px solid var(--Purple-600);
+    
+}
+ul,
+.todo-list,
+.list-All,
+.list-Active,
+.list-complete{
+    width: 100%;
+    height: fit-content;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    background-color: var(--Navy-900);
+    border-radius: 8px;
+    padding: 12px;
+    position: relative;
+}
+.list-empty{
+    height: 420px;
+}
+.list-All,
+.list-Active,
+.list-complete{
+    display: block;
+    list-style-type: none;
+}
+.todo-wrapper{
+    display: flex;
+    align-items: center;
+    padding: 24px 12px;
+    border-bottom: 1px solid var(--Purple-600);
+}
+.todo-wrapper span{
+    margin-right: 24px;
+}
+.form{
+    /* position: relative; */
+    /* height: fit-content;
+    background-color: var(--Navy-900); */
+}
+.footer{
+    /* position: absolute; */
+    /* bottom: 0; */
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    margin-top: 8px;
+    color: var(--Gray-600);
+}
+.footer-optns{
+    display: flex;
+    gap: 8px;
+    justify-content: space-between;
+    color: var(--Gray-600);
+}
+.footer-Not-Empty{
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    margin-top: 8px;
+    color: var(--Gray-600);
+}
+.todo-wrapper .suffix{
+    position: absolute;
+    right: 0;
+}
+.footer-paragraph{
+    display: flex;
+    justify-content: center;
+    color: var(--Gray-600);
+    font-size: 12px;
+}
+/* hover states */
+.theme-changer{
+    cursor: pointer;
+}
+.todo-wrapper span{
+    cursor: pointer;
+}
+.todo-wrapper .prefix:hover{
+    border: 3px solid var(--Blue-500);
+}
+.footer p:hover{
+    color: var(--Blue-500);
+    cursor: pointer;
+}
+.footer-optns p:hover{
+    color: white;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+}
+/* Removed States*/
+.removed{
+    text-decoration: line-through;
+    color: var(--Gray-600);
+}
+/* Active states */
+.active{
+    color: var(--Blue-500);
+}
